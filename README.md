@@ -1,80 +1,47 @@
-Student Management Android App
-A comprehensive Android application for managing student records with full CRUD (Create, Read, Update, Delete) operations using SQLite database.
+A simple and elegant Android weather app that displays real-time weather information using OpenWeatherMap API.
+
+ Features
+ Current Weather Display
+Temperature - Current temperature in Celsius
+
+City Name - Location name
+
+Weather Condition - Description (Sunny, Rainy, Cloudy, etc.)
+
+Min/Max Temperature - Daily temperature range
+
+Humidity - Current humidity percentage
+
+  API Integration
+OpenWeatherMap API - Real-time weather data
+
+Retrofit - Efficient API calls
+
+GSON - JSON parsing
+
+Error Handling - Network error handling
+
+Checking Weather
+Default City: App loads London weather on startup
+
+Search City: Enter city name and click Search
+
+Refresh: Click Refresh button to update current city
+
 Features
- CRUD Operations
-Add Student - Add new student records with validation
+Real-time Data: Gets current weather from API
 
-View Students - Display all students in a beautiful card layout
+Multiple Cities: Search any city worldwide
 
-Update Student - Edit existing student information
+Metric Units: Temperature in Celsius
 
-Delete Student - Remove students with confirmation dialog
-  Smart Validation
-Email Validation - Ensures valid email format (name@domain.com)
-
-Unique Phone Numbers - Prevents duplicate phone numbers
-
-Unique Registration Numbers - Ensures each student has a unique registration number
-
-Required Fields - All form fields must be filled
-
-Confirmation Dialogs - Prevents accidental deletions
-
-SQLite Database - Local data storage
-
-UNIQUE Constraints - Phone and registration numbers are unique
-
-Auto-increment IDs - Each student gets a unique ID
-
-Persistent Storage - Data persists between app sessions
+Error Messages: Clear feedback for invalid cities
 
 Key Components
-DatabaseHelper.java - Handles all database operations
-Student.java - Data model class
-StudentAdapter.java - Manages RecyclerView display
-MainActivity.java - Main screen with menu and student list
-AddEditStudentActivity.java - Form for adding/editing students
+ApiClient.java - Retrofit client setup
 
-  Usage Guide
-Adding a Student
-Click "Add Student" button or select from menu
+WeatherApi.java - API endpoint definitions
 
-Fill all required fields
+WeatherResponse.java - Data model classes
 
-Click "Save"
-
-The app validates inputs before saving
-
-Viewing Students
-Students are automatically listed on the main screen
-
-Click on a student card to view full details
-
-Scroll through the list to see all students
-
-Editing a Student
-Click the "Edit" button on the student card
-
-Modify the information
-
-Click "Save"
-
-The app validates unique constraints
-
-Deleting a Student
-Click the "Delete" button on the student card
-
-Confirm deletion in the dialog
-
-Student is permanently removed
-
-Menu Options
-Add Student: Open add student form
-
-Refresh: Reload student list
-
-Clear All: Delete all students (with confirmation)
-
-About: App information
-
-Exit: Close the app
+MainActivity.java - UI and business logic
